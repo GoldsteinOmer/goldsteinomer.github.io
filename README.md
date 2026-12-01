@@ -1,1 +1,0 @@
-# goldsteinomer.github.io
